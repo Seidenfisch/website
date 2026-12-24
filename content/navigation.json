@@ -20,6 +20,13 @@
     "ja": "文章",
     "visible": true
   },
+  "professional": {
+    "en": "Professional",
+    "de": "Berufliches",
+    "fr": "Professionnel",
+    "ja": "職歴",
+    "visible": true
+  },
   "about": {
     "en": "About",
     "de": "Über mich",
