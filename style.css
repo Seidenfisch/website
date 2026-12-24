@@ -340,3 +340,11 @@ html[lang="ja"] .hero-tagline{letter-spacing:-.025em}
   .site-header .nav-contact{padding:0 13px}
   .language-menu summary{min-width:54px;padding:0 10px}
 }
+
+/* Professional placeholder and five-item navigation. */
+.professional-page{min-height:48vh}
+.professional-page .intro-copy{margin-top:26px}
+@media(max-width:590px){
+  .site-header .nav-links{flex-wrap:wrap;gap:12px 18px}
+  .site-header .nav-links a{white-space:nowrap}
+}

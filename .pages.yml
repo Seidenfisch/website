@@ -225,6 +225,28 @@ content:
             type: boolean
             default: true
             description: "Hide this button without losing its labels."
+      - name: professional
+        label: "Professional button"
+        type: object
+        fields:
+          - name: en
+            label: "English (master) label"
+            type: string
+            required: true
+          - name: de
+            label: "German label"
+            type: string
+          - name: fr
+            label: "French label"
+            type: string
+          - name: ja
+            label: "Japanese label"
+            type: string
+          - name: visible
+            label: Show button
+            type: boolean
+            default: true
+            description: "Hide this button without losing its labels."
       - name: about
         label: "About button"
         type: object

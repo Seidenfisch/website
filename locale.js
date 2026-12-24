@@ -95,7 +95,7 @@
     // CMS-controlled navigation wording. Static HTML remains a usable fallback.
     // Links are matched by their fixed filenames, never by editable label text.
     const navigationPaths = { 'index.html': 'home', 'photos.html': 'work',
-      'writing.html': 'writing', 'about.html': 'about' };
+      'writing.html': 'writing', 'professional.html': 'professional', 'about.html': 'about' };
     fetch(root + 'content/navigation.json', { cache: 'no-cache' })
       .then(response => {
         if (!response.ok) throw new Error('Navigation settings unavailable');

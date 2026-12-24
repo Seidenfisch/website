@@ -28,7 +28,7 @@ The **full article text and embedded article images** are still in `writing/*.ht
 
 ## Navigation labels
 
-Open **Navigation labels** to edit the buttons in the header for **Home**, **Work**, **Writing**, **About**, and **Say hello**.
+Open **Navigation labels** to edit the buttons in the header for **Home**, **Work**, **Writing**, **Professional**, **About**, and **Say hello**.
 
 - Each button has an English master label and separate German, French, and Japanese labels. You can choose the wording independently in each language.
 - **Show button** hides a button in all languages without erasing its labels. Its link remains unchanged if you show it again.
@@ -36,6 +36,10 @@ Open **Navigation labels** to edit the buttons in the header for **Home**, **Wor
 - These short interface labels are **manually managed**, not processed by the DeepL content workflow. Changing the English wording will not overwrite your other languages, and automatic translation runs will not overwrite your choices.
 - If a translated label is blank, the English label is used as a fallback.
 - If JavaScript is disabled or settings cannot be loaded, the existing HTML navigation labels are shown.
+
+## Professional page
+
+The `professional.html` page (and `de/`, `fr/`, `ja/` versions) is available as a minimal placeholder. Its navigation label and visibility can be changed in **Navigation labels**. Page body content can be expanded later once the professional information and preferred structure are ready.
 
 ## About page
 
