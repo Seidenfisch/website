@@ -5,7 +5,7 @@ const ui = key => window.SDL ? window.SDL.t(key) : key;
 const assetRoot = document.documentElement.dataset.assetRoot || '';
 const displayCategory = {bicycles:ui('Bicycles'),keyboards:ui('Keyboards'),lamps:ui('Lamps')};
 const encodedPath = filename => assetRoot + encodeURI(filename.replace(/^\/+/, '')).replaceAll('#','%23');
-const filenameLabel = filename => filename.replace(/\s*\((Bicycle|Keyboard|Lamp)\)\.[^.]+$/i,'').replace(/\.[^.]+$/,'').replace(/\s*\d+$/,'').trim();
+const filenameLabel = filename => filename.split('/').pop().replace(/\s*\((Bicycle|Keyboard|Lamp)\)\.[^.]+$/i,'').replace(/\.[^.]+$/,'').replace(/\s*\d+$/,'').trim();
 
 async function initializeProjectPages() {
   const featured = document.getElementById('featured-project-grid');

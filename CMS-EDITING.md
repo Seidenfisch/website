@@ -13,8 +13,8 @@ The portfolio remains a static GitHub Pages site. [Pages CMS](https://app.pagesc
 Open **Work projects** to edit a project entry's title, category, date/period, status/whereabouts, description, and ordered image paths. Each entry is one row in `content/projects.json`.
 
 - Keep an existing project's **URL identifier** (`id`) unchanged, so old links keep working.
-- The **first image path** is the cover photograph.
-- Current photos live at the repository root, so paths look like `Brechschnell (Bicycle).JPEG`.
+- The **first image path** is the cover photograph. Paths are relative to the repository root.
+- Project photographs live in `assets/images/projects/`, so paths look like `assets/images/projects/Brechschnell (Bicycle).JPEG`. The original filenames are preserved.
 - To add new photos, upload them through Pages CMS **Media** (stored in `assets/uploads/`), then enter `assets/uploads/your-image.jpg` in the project's image paths. Move the image path to the first position if it should be the cover.
 - Projects without any image paths are excluded from the gallery.
 
@@ -51,4 +51,4 @@ Open **Credits page** to edit each heading and acknowledgement, including the au
 
 Pages CMS commits edits to GitHub. If editing `main`, GitHub Pages normally deploys them automatically. A hard refresh might be necessary if a browser has cached an old page.
 
-The content format is plain JSON, so editing on GitHub directly remains possible.
+The content format is plain JSON, so editing on GitHub directly remains possible.\n\n## Asset folders\n\n- `assets/images/projects/` contains project photographs, including older unreferenced original filenames.\n- `assets/articles/` contains writing images and PDFs.\n- `assets/uploads/` stores new images uploaded through Pages CMS.\n- Branding assets and the favicon stay at the repository root for now, to avoid changing site-wide references.\n\nWhen adding photos directly via GitHub, put them in `assets/images/projects/` and add their paths in Pages CMS. Do not move photos without updating the English and translated project JSON records; the translation workflow copies English image paths into translated records on its next run.
