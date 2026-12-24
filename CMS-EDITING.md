@@ -13,9 +13,9 @@ The portfolio remains a static GitHub Pages site. [Pages CMS](https://app.pagesc
 Open **Work projects** to edit a project entry's title, category, date/period, status/whereabouts, description, and ordered image paths. Each entry is one row in `content/projects.json`.
 
 - Keep an existing project's **URL identifier** (`id`) unchanged, so old links keep working.
-- The **first image path** is the cover photograph.
-- Current photos live at the repository root, so paths look like `Brechschnell (Bicycle).JPEG`.
-- To add new photos, upload them through Pages CMS **Media** (stored in `assets/uploads/`), then enter `assets/uploads/your-image.jpg` in the project's image paths. Move the image path to the first position if it should be the cover.
+- The **first image path** is the cover photograph. Paths are relative to the repository root.
+- Project photographs live in `assets/images/projects/`, so paths look like `assets/images/projects/Brechschnell (Bicycle).JPEG`. The original filenames are preserved.
+- To add new photos, upload them through Pages CMS **Media** (stored in `assets/images/uploads/`), then enter `assets/images/uploads/your-image.jpg` in the project's image paths. Move the image path to the first position if it should be the cover.
 - Projects without any image paths are excluded from the gallery.
 
 The Home featured projects remain Brechschnell, AEK II, and RotoLamp; their card text and photos follow the corresponding CMS entries.
@@ -39,7 +39,7 @@ Open **Navigation labels** to edit the buttons in the header for **Home**, **Wor
 
 ## About page
 
-Open **About page** in Pages CMS to edit the first headline line, the blue-accent second line, short introduction, interests, portrait image path and descriptive alt text. The image path is relative to the repository root, e.g. `Seiden (Photo of Author).jpg` or `assets/uploads/portrait.jpg`. The lower **Say hello** button uses the label from **Navigation labels** and keeps the fixed email link.
+Open **About page** in Pages CMS to edit the first headline line, the blue-accent second line, short introduction, interests, portrait image path and descriptive alt text. The image path is relative to the repository root, e.g. `assets/images/about/Seiden (Photo of Author).jpg` or `assets/images/uploads/portrait.jpg`. The lower **Say hello** button uses the label from **Navigation labels** and keeps the fixed email link.
 
 ## Credits page
 
@@ -51,4 +51,4 @@ Open **Credits page** to edit each heading and acknowledgement, including the au
 
 Pages CMS commits edits to GitHub. If editing `main`, GitHub Pages normally deploys them automatically. A hard refresh might be necessary if a browser has cached an old page.
 
-The content format is plain JSON, so editing on GitHub directly remains possible.
+The content format is plain JSON, so editing on GitHub directly remains possible.\n\n## Asset folders\n\n- `assets/images/projects/` contains project photographs, including older unreferenced original filenames.\n- `assets/images/articles/` contains writing illustrations; `assets/articles/` retains source PDFs.\n- `assets/images/uploads/` stores new images uploaded through Pages CMS.\n- `assets/images/branding/` contains the SDL logo and older branding graphics.\n- `assets/images/about/` contains the About-page portrait.\n- `favicon.png` remains at the repository root for conventional browser favicon requests.\n\nWhen adding photos directly via GitHub, put them in `assets/images/projects/` and add their paths in Pages CMS. Do not move photos without updating the English and translated project JSON records; the translation workflow copies English image paths into translated records on its next run.
