@@ -15,17 +15,17 @@
       "show_inspirations": true,
       "description": "Ein Villiger Arrow, der von der örtlichen Velobörse stammt; lackiert mit derselben Technik wie bei [Red Road](https://seiden-design-labs.com/project?id=red-road). Mit Ausnahme des Rahmens und der Federgabel wurden fast alle Teile durch neuere Komponenten ersetzt; der 3x7-Antrieb wurde gegen eine Single-Speed-Konfiguration ausgetauscht.",
       "images": [
-        "Villiger Full Shot 1 (Bicycle).JPG",
-        "Villiger Hero Shot (Bicycle).JPG",
-        "Villiger Arrow Prestige Shot (Bicycle).JPEG",
-        "Villiger Arrow Drivetrain Close Up (Bicycle).JPEG",
-        "Villiger Full Shot 2 (Bicycle).JPG",
-        "Villiger Frame (Bicycle).JPG",
-        "Villiger Close Up Drivetrain (Bicycle).JPG",
-        "Villiger Close Up Drivetrain 2 (Bicycle).JPG",
-        "Villiger Close Up Frame (Bicycle).JPG",
-        "Villiger Close Up Frame 2 (Bicycle).JPG",
-        "Villiger Close Up Headtube (Bicycle).JPG"
+        "assets/images/projects/Villiger Full Shot 1 (Bicycle).JPG",
+        "assets/images/projects/Villiger Hero Shot (Bicycle).JPG",
+        "assets/images/projects/Villiger Arrow Prestige Shot (Bicycle).JPEG",
+        "assets/images/projects/Villiger Arrow Drivetrain Close Up (Bicycle).JPEG",
+        "assets/images/projects/Villiger Full Shot 2 (Bicycle).JPG",
+        "assets/images/projects/Villiger Frame (Bicycle).JPG",
+        "assets/images/projects/Villiger Close Up Drivetrain (Bicycle).JPG",
+        "assets/images/projects/Villiger Close Up Drivetrain 2 (Bicycle).JPG",
+        "assets/images/projects/Villiger Close Up Frame (Bicycle).JPG",
+        "assets/images/projects/Villiger Close Up Frame 2 (Bicycle).JPG",
+        "assets/images/projects/Villiger Close Up Headtube (Bicycle).JPG"
       ]
     },
     {
@@ -43,13 +43,13 @@
       "show_inspirations": true,
       "description": "Ein Gravelbike, das hauptsächlich aus Komponenten von AliExpress zusammengebaut wurde; besonders hervorzuheben sind der 11-fach-Antrieb von LTWOO und die TRP HYRD-Bremssättel. \n\nDie Inspiration für die Lackierung entstand dadurch, dass der Rahmenhersteller mehrere A4-Blätter mit chinesischen Briefmarken verwendet hatte, um die Versandkosten zu decken. \n\nDie grün-goldenen Farben sind eine Anspielung auf die chinesische Post (China Post), während die Beige- und Rottöne für Verpackungs- und Versandetiketten stehen. Die Briefmarken wurden in die Lackierung integriert und sind nun weiterhin auf dem Rahmen unterwegs.\n",
       "images": [
-        "Brechschnell Hero Shot (Bicycle).JPG",
-        "Brechschnell (Bicycle).JPEG",
-        "Brechschnell 2 (Bicycle).JPEG",
-        "Brechschnell 3 (Bicycle).JPEG",
-        "Brechschnell Front Shot (Bicycle).JPG",
-        "Brechschnell Second Shot (Bicycle).JPG",
-        "Brechschnell Side Shot (Bicycle).JPG"
+        "assets/images/projects/Brechschnell Hero Shot (Bicycle).JPG",
+        "assets/images/projects/Brechschnell (Bicycle).JPEG",
+        "assets/images/projects/Brechschnell 2 (Bicycle).JPEG",
+        "assets/images/projects/Brechschnell 3 (Bicycle).JPEG",
+        "assets/images/projects/Brechschnell Front Shot (Bicycle).JPG",
+        "assets/images/projects/Brechschnell Second Shot (Bicycle).JPG",
+        "assets/images/projects/Brechschnell Side Shot (Bicycle).JPG"
       ]
     },
     {
@@ -68,22 +68,22 @@
       "show_inspirations": true,
       "description": "Ein Beach Cruiser in einer Farbgebung im Miami-Stil; der Lackeffekt wurde mithilfe einer zerknüllten Plastiktüte erzielt, um die marmorierte Struktur zu erzeugen.\n\nDie Felge des Hinterrads ist mit dem RGPB-Logo verziert und von Hand gespeicht.",
       "images": [
-        "Miami Cruise Full Shot 3 (Bicycle).JPG",
-        "Miami Cruise (Bicycle).JPEG",
-        "Miami Cruise Full Shot 1 (Bicycle).JPG",
-        "Miami Cruise Full Shot 2 (Bicycle).JPG",
-        "Miami Cruise Full Shot 4 (Bicycle).JPG",
-        "Miami Cruise Full Shot 5 (Bicycle).JPG",
-        "Miami Cruise 2 (Bicycle).JPEG",
-        "Miami Cruise 3 (Bicycle).JPEG",
-        "Miami Cruise 4 (Bicycle).JPEG",
-        "Miami Cruise Close Up Chainring (Bicycle).JPG",
-        "Miami Cruise Close Up Down Tube (Bicycle).JPG",
-        "Miami Cruise Close Up Front Wheel (Bicycle).JPG",
-        "Miami Cruise Close Up Headtube (Bicycle).JPG",
-        "Miami Cruise Close Up Rear Wheel (Bicycle).JPG",
-        "Miami Cruise Close Up Seat Tube (Bicycle).JPG",
-        "Miami Cruise Close Up Seatstays (Bicycle).JPG"
+        "assets/images/projects/Miami Cruise Full Shot 3 (Bicycle).JPG",
+        "assets/images/projects/Miami Cruise (Bicycle).JPEG",
+        "assets/images/projects/Miami Cruise Full Shot 1 (Bicycle).JPG",
+        "assets/images/projects/Miami Cruise Full Shot 2 (Bicycle).JPG",
+        "assets/images/projects/Miami Cruise Full Shot 4 (Bicycle).JPG",
+        "assets/images/projects/Miami Cruise Full Shot 5 (Bicycle).JPG",
+        "assets/images/projects/Miami Cruise 2 (Bicycle).JPEG",
+        "assets/images/projects/Miami Cruise 3 (Bicycle).JPEG",
+        "assets/images/projects/Miami Cruise 4 (Bicycle).JPEG",
+        "assets/images/projects/Miami Cruise Close Up Chainring (Bicycle).JPG",
+        "assets/images/projects/Miami Cruise Close Up Down Tube (Bicycle).JPG",
+        "assets/images/projects/Miami Cruise Close Up Front Wheel (Bicycle).JPG",
+        "assets/images/projects/Miami Cruise Close Up Headtube (Bicycle).JPG",
+        "assets/images/projects/Miami Cruise Close Up Rear Wheel (Bicycle).JPG",
+        "assets/images/projects/Miami Cruise Close Up Seat Tube (Bicycle).JPG",
+        "assets/images/projects/Miami Cruise Close Up Seatstays (Bicycle).JPG"
       ]
     },
     {
@@ -101,8 +101,8 @@
       "show_inspirations": true,
       "description": "Ein rot lackiertes Triban RC 120 (Decathlon); der Lackeffekt wurde mithilfe einer Plastiktüte erzielt, mit der auf dem roten Untergrund eine silberne Marmorstruktur erzeugt wurde, die anschließend mit roter Candy-Lackierung und Klarlack überzogen wurde.\n\nDas Fahrrad wurde 2026 an einen Freund in der Schweiz verkauft.",
       "images": [
-        "Red Road (Bicycle).JPEG",
-        "Red Road Paint Close-Up (Bicycle).JPEG"
+        "assets/images/projects/Red Road (Bicycle).JPEG",
+        "assets/images/projects/Red Road Paint Close-Up (Bicycle).JPEG"
       ]
     },
     {
@@ -121,12 +121,12 @@
       "show_inspirations": true,
       "description": "Eine Tastatur mit 60-Prozent-Layout, die aus Teilen einer defekten [Apple Extended Keyboard II](https://en.wikipedia.org/wiki/Apple_keyboards#Macintosh_Keyboard_(M0110)) zusammengebaut wurde; diese Tastatur ist mit weißen ALPS-Schaltern ausgestattet. \n\nDie maßgefertigte Rückplatte für diese Tastatur wurde auf Anfrage eines befreundeten Tastaturliebhabers in Schweden angefertigt. Die Tastaturmatrix ist von Hand mit einem ATmega32u4-Controller verdrahtet. Um die Vergilbung der ABS-Leertaste zu beseitigen, wurde Wasserstoffperoxid verwendet.\n\nDie Tastatur wurde 2016 an einen Freund in der Schweiz verschenkt.",
       "images": [
-        "AEK II Final Product Prestige Shot (Keyboard).JPG",
-        "AEK II Assembly 1 Double Spread (Keyboard).jpg",
-        "AEK II Mini Fabrication (Keyboard).jpg",
-        "AEK II Handwiring (Keyboard).JPG",
-        "AEK II Finished Product Double Spread (Keyboard).jpg",
-        "AEK II Bunny Ears (Keyboard).jpg"
+        "assets/images/projects/AEK II Final Product Prestige Shot (Keyboard).JPG",
+        "assets/images/projects/AEK II Assembly 1 Double Spread (Keyboard).jpg",
+        "assets/images/projects/AEK II Mini Fabrication (Keyboard).jpg",
+        "assets/images/projects/AEK II Handwiring (Keyboard).JPG",
+        "assets/images/projects/AEK II Finished Product Double Spread (Keyboard).jpg",
+        "assets/images/projects/AEK II Bunny Ears (Keyboard).jpg"
       ]
     },
     {
@@ -144,11 +144,11 @@
       "show_inspirations": true,
       "description": "Ein Ziffernblock, der kostengünstig und vollständig programmierbar ist. Konzipiert für eine Serienproduktion von 25 Stück. \n\nDas Acrylgehäuse und das Leiterplattenlayout wurden speziell für das PoorPad-Projekt angefertigt.",
       "images": [
-        "PoorPad PCBs (Keyboard).jpg",
-        "PoorPad Render (Keyboard).jpg",
-        "PoorPad Prototype 1 (Keyboard).jpg",
-        "PoorPad Acrylic Case Protoype (Keyboard).jpg",
-        "PoorPad Prototype 2 (Keyboard).jpg"
+        "assets/images/projects/PoorPad PCBs (Keyboard).jpg",
+        "assets/images/projects/PoorPad Render (Keyboard).jpg",
+        "assets/images/projects/PoorPad Prototype 1 (Keyboard).jpg",
+        "assets/images/projects/PoorPad Acrylic Case Protoype (Keyboard).jpg",
+        "assets/images/projects/PoorPad Prototype 2 (Keyboard).jpg"
       ]
     },
     {
@@ -166,10 +166,10 @@
       "show_inspirations": true,
       "description": "Dieser Ziffernblock wurde entwickelt, um das Fehlen eines Ziffernblocks bei der Tada68, einer Tastatur mit 65-%-Layout, auszugleichen. Das Gehäuse wurde so gestaltet, dass es sich der Geometrie des Tada68-Gehäuses anpasst; der Ziffernblock verfügt über durchsichtige Gateron-Schalter mit einer Betätigungskraft von 35 g. Die interne Elektronik wurde von Hand mit einem Atmega32u4-Controller verdrahtet. Zur Glättung der 3D-gedruckten Oberfläche wurde Sprühfarbe verwendet.\n\nDieser Ziffernblock ist derzeit in meinem Wohnzimmer ausgestellt.",
       "images": [
-        "Tada68 Numpad Prestige Shot (Keyboard).jpg",
-        "Tada68 Numpad Side View(Keyboard).jpg",
-        "Tada68 Numpad Internal View (Keyboard).jpg",
-        "Tada68 Numpad Raw Case (Keyboard).jpg"
+        "assets/images/projects/Tada68 Numpad Prestige Shot (Keyboard).jpg",
+        "assets/images/projects/Tada68 Numpad Side View(Keyboard).jpg",
+        "assets/images/projects/Tada68 Numpad Internal View (Keyboard).jpg",
+        "assets/images/projects/Tada68 Numpad Raw Case (Keyboard).jpg"
       ]
     },
     {
@@ -188,9 +188,9 @@
       "show_inspirations": true,
       "description": "Inspiriert von Betten im Rennwagen-Stil und als Scherz konzipiert, präsentiert sich dieses hochmoderne Eingabegerät in Form eines eigenständigen Ziffernblocks. Die Tastaturmatrix wurde manuell mit einem ATmega32u4-Breakout-Board verdrahtet, wodurch das Gerät vollständig programmierbar ist.\nEine rote LED wurde hinzugefügt, um die Unterbodenbeleuchtung zu gewährleisten und die Höchstgeschwindigkeit zu erhöhen – allerdings auf Kosten einer höheren Wärmeentwicklung.\n\nDas SpeedPad wurde 2016 an einen Kunden in den USA verkauft.",
       "images": [
-        "SpeedPad In Use (Keyboard).jpg",
-        "SpeedPad Keycapless (Keyboard).jpg",
-        "SpeedPad Electronics (Keyboard).jpg"
+        "assets/images/projects/SpeedPad In Use (Keyboard).jpg",
+        "assets/images/projects/SpeedPad Keycapless (Keyboard).jpg",
+        "assets/images/projects/SpeedPad Electronics (Keyboard).jpg"
       ]
     },
     {
@@ -208,8 +208,8 @@
       "show_inspirations": true,
       "description": "Eine Tastatur ohne Rückplatte mit einem lasergeschnittenen Holzgehäuse und Schaltern zur Leiterplattenmontage. Die Konstruktion besteht aus einem Sandwich-Gehäuse mit zwei verleimten Schichten, die mit feinen Holzschrauben an der unteren Schicht befestigt sind. Die Tastenkappen stammen von einer Cherry G80-1800.\n\nDiese Tastatur wurde für einen Freund in der Schweiz angefertigt und ihm anschließend geschenkt.",
       "images": [
-        "WoodBoard (Keyboard).jpg",
-        "WoodBoard CloseUp (Keyboard).jpg"
+        "assets/images/projects/WoodBoard (Keyboard).jpg",
+        "assets/images/projects/WoodBoard CloseUp (Keyboard).jpg"
       ]
     },
     {
@@ -227,8 +227,8 @@
       "show_inspirations": true,
       "description": "Ein Tastaturgehäuse, das so konzipiert ist, dass es in zwei getrennten Hälften gedruckt werden kann, um den Druckbettgrößen der meisten 3D-Drucker gerecht zu werden. Nach einigen Prototypenrunden wurde das Projekt aufgrund mangelnder technischer Machbarkeit im Vergleich zu vorgefertigten Alternativen aufgegeben.",
       "images": [
-        "PrintKeeb Assembly 1 (Keyboard).jpg",
-        "PrintKeeb Assembly 2 (Keyboard).jpg"
+        "assets/images/projects/PrintKeeb Assembly 1 (Keyboard).jpg",
+        "assets/images/projects/PrintKeeb Assembly 2 (Keyboard).jpg"
       ]
     },
     {
@@ -247,8 +247,8 @@
       "show_inspirations": true,
       "description": "Dieses Projekt entstand aus einer ausrangierten Schreibtischlampe und dem Bedarf an direkter Beleuchtung über meinem Arbeitsplatz. Der Diffusor sowie das Elektronikgehäuse und die Bedienelemente sind 3D-gedruckt, der Gelenkarm und der Lampenschirm stammen von der ausrangierten Schreibtischlampe. Die Lampe lässt sich über die dreitastige Bedienoberfläche ein- und ausschalten sowie dimmen; im Inneren des Gehäuses befindet sich eine einfache Dimmerschaltung von AliExpress sowie ein Kabel, das zu einem handelsüblichen 12-V-Netzteil führt. Die Beleuchtung im Inneren der Lampe erfolgt über eine Reihe von LED-Streifen hinter dem Diffusor.\n\nDie Lampe wurde später entsorgt, als der oben genannte Arbeitsbereich nicht mehr existierte.",
       "images": [
-        "ReLamp Action Shot (Lamp).jpg",
-        "ReLamp AssemblyTesting (Lamp).jpg"
+        "assets/images/projects/ReLamp Action Shot (Lamp).jpg",
+        "assets/images/projects/ReLamp AssemblyTesting (Lamp).jpg"
       ]
     },
     {
@@ -267,9 +267,9 @@
       "show_inspirations": true,
       "description": "Diese Lampe wurde entwickelt, um die unzureichende Innenbeleuchtung in meinem Wohnzimmer zu beheben. Das Gehäuse wurde im 3D-Druckverfahren hergestellt und verfügt über einen LED-Streifen sowie ein Potentiometer, das als Dimmer dient; die Stromversorgung erfolgt über ein handelsübliches 12-V-Netzteil. Die Helligkeit der Lampe lässt sich durch Drehen des Lampenschirms regulieren.",
       "images": [
-        "RotoLamp Action Shot (Lamp).jpg",
-        "RotoLamp (Lamp).jpg",
-        "RotoLamp Side View (Lamp).JPG"
+        "assets/images/projects/RotoLamp Action Shot (Lamp).jpg",
+        "assets/images/projects/RotoLamp (Lamp).jpg",
+        "assets/images/projects/RotoLamp Side View (Lamp).JPG"
       ]
     }
   ]
