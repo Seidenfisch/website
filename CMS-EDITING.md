@@ -6,11 +6,11 @@ The portfolio remains a static GitHub Pages site. [Pages CMS](https://app.pagesc
 
 1. Merge the Pages CMS setup pull request into `main`.
 2. Open [Pages CMS](https://app.pagescms.org/) and choose `Seidenfisch/website` on the `main` branch.
-3. Refresh the repository if it was already open. You should see **Work projects**, **Writing context**, and **Navigation labels** in the sidebar.
+3. Refresh the repository if it was already open. You should see **Projects**, **Writing context**, and **Navigation labels** in the sidebar.
 
-## Work projects
+## Projects
 
-Open **Work projects** to edit a project entry's title, category, date/period, status/whereabouts, description, and ordered image paths. Each entry is one row in `content/projects.json`.
+Open **Projects** to edit a project entry's title, category, date/period, status/whereabouts, description, and ordered image paths. Each entry is one row in `content/projects.json`.
 
 - Keep an existing project's **URL identifier** (`id`) unchanged, so old links keep working.
 - The **first image path** is the cover photograph. Paths are relative to the repository root.
@@ -28,7 +28,7 @@ The **full article text and embedded article images** are still in `writing/*.ht
 
 ## Navigation labels
 
-Open **Navigation labels** to edit the buttons in the header for **Home**, **Work**, **Writing**, **Professional**, **About**, and **Say hello**.
+Open **Navigation labels** to edit the buttons in the header for **Home**, **Projects**, **Writing**, **Professional**, **About**, and **Say hello**.
 
 - Each button has an English master label and separate German, French, and Japanese labels. You can choose the wording independently in each language.
 - **Show button** hides a button in all languages without erasing its labels. Its link remains unchanged if you show it again.

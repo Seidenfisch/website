@@ -1,11 +1,11 @@
 # SDL content editor — https://app.pagescms.org/
-# Work and Writing context are editable without changing site code.
+# Projects and Writing context are editable without changing site code.
 media:
   input: assets/images/uploads
   output: /assets/images/uploads
 content:
   - name: projects
-    label: Work projects
+    label: Projects
     type: file
     path: content/projects.json
     format: json
@@ -182,7 +182,7 @@ content:
             default: true
             description: "Hide this button without losing its labels."
       - name: work
-        label: "Work button"
+        label: "Projects button"
         type: object
         fields:
           - name: en
