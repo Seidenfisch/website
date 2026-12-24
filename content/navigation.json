@@ -7,10 +7,10 @@
     "visible": true
   },
   "work": {
-    "en": "Work",
-    "de": "Arbeiten",
+    "en": "Projects",
+    "de": "Projekte",
     "fr": "Projets",
-    "ja": "作品",
+    "ja": "プロジェクト",
     "visible": true
   },
   "writing": {
