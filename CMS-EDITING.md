@@ -10,6 +10,8 @@ The portfolio remains a static GitHub Pages site. [Pages CMS](https://app.pagesc
 
 ## Projects
 
+The Projects archive is available at `/projects` in English, and `/de/projects`, `/fr/projects`, `/ja/projects` in the other languages. Legacy `/photos` URLs redirect to these pages. The individual project URLs remain unchanged.
+
 Open **Projects** to edit a project entry's title, category, date/period, status/whereabouts, description, and ordered image paths. Each entry is one row in `content/projects.json`.
 
 - Keep an existing project's **URL identifier** (`id`) unchanged, so old links keep working.

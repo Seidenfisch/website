@@ -92,7 +92,7 @@ if (detail) {
     const heading = document.createElement('h1');
     heading.textContent = ui('Project not found.');
     const link = document.createElement('a');
-    link.href = 'photos.html';
+    link.href = 'projects';
     link.className = 'text-link';
     link.textContent = ui('← Back to all projects');
     detail.append(heading,link);
@@ -161,7 +161,7 @@ if (detail) {
     const nav = document.createElement('div');
     nav.className = 'detail-nav';
     const back = document.createElement('a');
-    back.href = 'photos.html';
+    back.href = 'projects';
     back.className = 'text-link';
     back.textContent = ui('← All projects');
     const nextProject = projects[(projects.indexOf(project)+1) % projects.length];
